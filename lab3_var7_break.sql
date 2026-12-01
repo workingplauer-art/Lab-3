@@ -38,9 +38,15 @@ RIGHT JOIN Order_items oi ON p.Product_ID = oi.Product_ID
 ORDER BY oi.Order_number;
 
 
+-- Full join
+SELECT *
+FROM Products p
+FULL JOIN Order_items oi ON p.Product_ID = oi.Product_ID
+ORDER BY p.Product_ID;
+
 
 -- Симметричное соединение для сравнения
--- Выводит только те строки, где товар есть в каталоге и он заказан (без [null]).
+-- Выводит только те строки, где товар есть в каталоге и он заказан (без [null]). INNER
 
 SELECT *
 FROM Products p
