@@ -10,11 +10,13 @@ VALUES
 (1014, 995, 9,  'Pack'),
 (1015, 996, 15, 'Box');
 
+-- Left Join
 SELECT *
 FROM Products p
 LEFT JOIN Order_items oi ON p.Product_ID = oi.Product_ID
 ORDER BY p.Product_ID;
 
+-- Right Join
 SELECT *
 FROM Products p
 RIGHT JOIN Order_items oi ON p.Product_ID = oi.Product_ID
